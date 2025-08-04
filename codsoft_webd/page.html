@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Bright Landing Page</title>
+  <style>
+    :root {
+      --primary: #f67280;
+      --secondary: #f8b195;
+      --accent: #c06c84;
+      --light-bg: #fff0f5;
+      --text-dark: #333;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: var(--light-bg);
+      color: var(--text-dark);
+    }
+
+    header {
+      background-color: var(--primary);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 3em;
+      margin: 0;
+    }
+
+    header p {
+      font-size: 1.2em;
+      margin-top: 10px;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      background-color: #ffffff;
+      padding: 12px 0;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: var(--primary);
+      font-weight: 600;
+    }
+
+    nav a:hover {
+      color: var(--accent);
+    }
+
+    .main {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      padding: 50px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .text {
+      flex: 1;
+      min-width: 300px;
+      padding: 20px;
+    }
+
+    .text h2 {
+      font-size: 2.2em;
+      color: var(--accent);
+    }
+
+    .text p {
+      font-size: 1.1em;
+      margin-top: 15px;
+      line-height: 1.6;
+    }
+
+    .cta {
+      margin-top: 20px;
+    }
+
+    .cta a {
+      text-decoration: none;
+      background-color: var(--secondary);
+      color: white;
+      padding: 12px 25px;
+      border-radius: 6px;
+      font-weight: bold;
+      transition: background-color 0.3s ease;
+    }
+
+    .cta a:hover {
+      background-color: var(--primary);
+    }
+
+    .image {
+      flex: 1;
+      min-width: 300px;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .image img {
+      max-width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #fafafa;
+      color: #555;
+      margin-top: 40px;
+      font-size: 0.9em;
+    }
+
+    @media (max-width: 768px) {
+      .main {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .text h2 {
+        font-size: 1.8em;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Welcome to My Landing Page</h1>
+    <p>Bright. Clean. Simple. Made with Love and HTML & CSS.</p>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Features</a>
+    <a href="#">Projects</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <div class="main">
+    <div class="text">
+      <h2>Create With Confidence</h2>
+      <p>
+        This is a beginner-friendly landing page built using only HTML and CSS. It's clean, colorful, and perfect for showcasing your first projects. Add your own personality to it!
+      </p>
+      <div class="cta">
+        <a href="#">Start Now</a>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 Your Name. Made with ❤️ using HTML & CSS.
+  </footer>
+
+</body>
+</html>
